@@ -57,7 +57,6 @@ python main.py
 <ul>
   <li><b>Blur Dinâmico:</b> Identificação e ocultação de rostos (<i>person</i>) com <code>blur_ratio = 50</code>.</li>
   <li><b>Detecção de Proximidade:</b> Lógica preparada para detectar telas a 5m e bloquear a função de gravação.</li>
-  <li><b>Gestão via MDM:</b> O software permite o <i>Remote Wipe</i> (limpeza remota) em caso de perda do dispositivo.</li>
 </ul>
 
 <hr>
